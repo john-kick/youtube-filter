@@ -1,0 +1,15 @@
+{
+  "name": "youtube-filter",
+  "author": {
+    "name": "Andre Löwen",
+    "url": "https://github.com/john-kick",
+    "email": "andre010400@web.de"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5",
+    "web-ext": "^10.2.0"
+  }
+}

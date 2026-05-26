@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <meta charset="utf-8" />
+        <link rel="stylesheet" href="configure_filter.css" />
+    </head>
+
+    <body>
+        <div id="popup-content">
+            <h1>Blacklist</h1>
+            <p id="description">
+                Hide videos containing these keywords from your YouTube homepage.
+                Only works with basic text comparison (for now).
+            </p>
+            <label for="search">Search</label>
+            <input id="search" placeholder="Search for keyword" />
+            <ul id="blacklist">
+                <!-- Will be populated from config -->
+            </ul>
+        </div>
+        <label for="add-keyword">Add keyword</label>
+        <input id="add-keyword" placeholder="Keyword" />
+        <button id="add">Add</button>
+        <button id="clear-blacklist">Clear blacklist</button>
+
+        <script src="configure_filter.js"></script>
+    </body>
+</html>
